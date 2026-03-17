@@ -1,0 +1,26 @@
+# Astro Runtime 3.1-3 includes many pre-installed providers
+# Only add versions if you need specific functionality or to override runtime defaults
+
+# Standard operators (BashOperator, PythonOperator, EmptyOperator) - NEW REQUIREMENT for Airflow 3
+apache-airflow-providers-standard>=1.0.0
+
+# Database providers - versions compatible with Airflow 3.1
+apache-airflow-providers-postgres>=5.12.0
+apache-airflow-providers-snowflake>=5.7.0
+
+# AWS for S3Hook
+apache-airflow-providers-amazon>=8.27.0
+
+# MongoDB and MySQL providers - Airflow 3.1 compatible
+apache-airflow-providers-mysql>=5.12.0
+apache-airflow-providers-mongo>=5.3.0
+
+# ClickHouse connectivity
+clickhouse-driver>=0.2.7         # Native TCP protocol (better performance)
+airflow-clickhouse-plugin>=0.10.0  # Airflow operators/hooks
+lz4>=4.3.0                       # LZ4 compression for ClickHouse (improves performance)
+
+# Data processing for MongoDB → ClickHouse ETL
+pandas>=2.0.0                    # DataFrame operations
+pyarrow>=14.0.0                  # Parquet format (columnar)
+python-dateutil>=2.8.0           # Datetime parsing

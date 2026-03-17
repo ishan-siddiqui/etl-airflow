@@ -1,0 +1,9 @@
+.git
+.env
+.DS_Store # macOS specific ignore
+airflow_settings.yaml
+__pycache__/
+astro
+CLAUDE.md
+# MongoDB → ClickHouse ETL temporary staging files
+include/data/*.parquet
